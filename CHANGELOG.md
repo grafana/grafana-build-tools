@@ -1,4 +1,17 @@
 <a name="unreleased"></a>
+## [2.2.1](https://github.com/grafana/grafana-build-tools/compare/v2.2.0...v2.2.1) (2026-12-09)
+
+
+### Fixes and patches
+
+* Update go Docker tag to v1.27.5 [SECURITY] ([#720](https://github.com/grafana/grafana-build-tools/issues/720)) ([3356e82](https://github.com/grafana/grafana-build-tools/commit/3356e82935c3ffbf68ea0370b47cbc93097076d7))
+
+
+### Miscellaneous Chores
+
+* Update go:1.27.4 Docker digest to 6c84d96 [SECURITY] ([#716](https://github.com/grafana/grafana-build-tools/issues/716)) ([fe57e30](https://github.com/grafana/grafana-build-tools/commit/fe57e307915f95f4281b7e480a5c6714668cfdd1))
+* Update go:1.27.5 Docker digest to 6db9523 [SECURITY] ([#721](https://github.com/grafana/grafana-build-tools/issues/721)) ([7c23426](https://github.com/grafana/grafana-build-tools/commit/7c2342606677dfe82c807e629382d5ed17af94b9))
+
 ## [2.2.0](https://github.com/grafana/grafana-build-tools/compare/v2.1.0...v2.2.0) (2026-11-27)
 
 
