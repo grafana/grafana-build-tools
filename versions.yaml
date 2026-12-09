@@ -27,7 +27,7 @@ lefthook:
   version: v2.2.3 # renovate: datasource=github-releases depName=lefthook packageName=evilmartians/lefthook
 
 buf:
-  version: v1.75.0 # renovate: datasource=github-releases depName=buf packageName=bufbuild/buf
+  version: v1.76.0 # renovate: datasource=github-releases depName=buf packageName=bufbuild/buf
 
 dockerfile_json:
   version: v1.2.2 # renovate: datasource=github-releases depName=dockerfile-json packageName=keilerkonzept/dockerfile-json
