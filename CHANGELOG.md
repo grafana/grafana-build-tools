@@ -1,4 +1,17 @@
 <a name="unreleased"></a>
+## [2.3.0](https://github.com/grafana/grafana-build-tools/compare/v2.2.1...v2.3.0) (2026-12-09)
+
+
+### Features and minor updates
+
+* Update dependency buf to v1.76.0 ([#719](https://github.com/grafana/grafana-build-tools/issues/719)) ([aaf0168](https://github.com/grafana/grafana-build-tools/commit/aaf0168d8cde7481f1a046ecfac78787a74aad9e))
+* Update dependency shellcheck to v0.12.0 ([#718](https://github.com/grafana/grafana-build-tools/issues/718)) ([dc79865](https://github.com/grafana/grafana-build-tools/commit/dc79865083bda56a8cab94229f426569850e3d45))
+
+
+### Fixes and patches
+
+* Update dependency lefthook to v2.2.4 ([#715](https://github.com/grafana/grafana-build-tools/issues/715)) ([1dc9709](https://github.com/grafana/grafana-build-tools/commit/1dc9709c4dc31d7ea872d2faaaa149b4edb4616d))
+
 ## [2.2.1](https://github.com/grafana/grafana-build-tools/compare/v2.2.0...v2.2.1) (2026-12-09)
 
 
