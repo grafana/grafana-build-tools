@@ -1,4 +1,11 @@
 <a name="unreleased"></a>
+## [2.3.1](https://github.com/grafana/grafana-build-tools/compare/v2.3.0...v2.3.1) (2026-12-17)
+
+
+### Miscellaneous Chores
+
+* Update go:1.27.5 Docker digest to 69a6673 ([#727](https://github.com/grafana/grafana-build-tools/issues/727)) ([a1d54b8](https://github.com/grafana/grafana-build-tools/commit/a1d54b8e1fe14ff4980a8fcd0c08170ecfd66ee1))
+
 ## [2.3.0](https://github.com/grafana/grafana-build-tools/compare/v2.2.1...v2.3.0) (2026-12-09)
 
 
