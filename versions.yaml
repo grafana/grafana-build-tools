@@ -44,7 +44,7 @@ git_chglog:
 go:
   custom_build: true
   custom_install: true
-  version: 1.27.5 # sha256:6db9523eb7ed8157357b9730693b4f860d7b087b22b3beda68c31f222a90f3c4 # renovate: datasource=docker depName=go packageName=golang
+  version: 1.27.5 # sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb # renovate: datasource=docker depName=go packageName=golang
 
 golangci_lint:
   version: v1.64.8
