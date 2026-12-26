@@ -50,7 +50,7 @@ golangci_lint:
   version: v1.64.8
 
 golangci_lint_v2:
-  version: v2.15.0 # renovate: datasource=github-releases depName=golangci-lint packageName=golangci/golangci-lint
+  version: v2.16.0 # renovate: datasource=github-releases depName=golangci-lint packageName=golangci/golangci-lint
 
 gomplate:
   version: v5.2.0 # renovate: datasource=github-releases depName=gomplate packageName=hairyhenderson/gomplate
